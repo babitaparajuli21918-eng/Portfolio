@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Babita Parajuli</title>
+  <meta name="description" content="Education, experience, training and skills of Babita Parajuli, a B.Sc.CSIT student in Kathmandu.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="layout">
+    <!-- Profile card: the same on every page -->
+    <aside class="slab profile" aria-label="Profile">
+      <div class="who">
+        <div class="photo"><img src="images/profile.webp" width="480" height="480" alt="Portrait of Babita Parajuli"></div>
+        <div>
+          <p class="name">Babita Parajuli</p>
+          <p class="role">B.Sc.CSIT student</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="key small" id="show-contacts" type="button" aria-controls="contacts">Show contacts</button>
+        <button class="key small" id="theme" type="button">Light mode</button>
+      </div>
+      <ul class="contacts" id="contacts">
+        <li><span class="label">Email</span><a href="mailto:babitaparajuli21918@gmail.com">babitaparajuli21918<wbr>@gmail.com</a></li>
+        <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/babita-parajuli-7324643a0">View my profile</a></li>
+        <li><span class="label">GitHub</span><a href="https://github.com/babitaparajuli21918-eng">See my code</a></li>
+        <li><span class="label">Location</span>Kathmandu, Nepal</li>
+      </ul>
+    </aside>
+
+    <!-- Page content -->
+    <div class="content">
+      <nav aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html" aria-current="page">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <main id="main">
+        <div class="title-row">
+          <h1>Resume</h1>
+          <button class="key main-key" id="print" type="button">Print or save as PDF</button>
+        </div>
+
+        <h2>Education</h2>
+        <ol class="slab timeline">
+          <li>
+            <p class="when">2025 to 2029</p>
+            <div>
+              <h3>B.Sc.CSIT, Computer Science</h3>
+              <p class="soft">Kathmandu Valley College, Kathmandu. Currently in third semester.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">2022 to 2024</p>
+            <div>
+              <h3>Higher secondary, Science with Computer Science</h3>
+              <p class="soft">Kathmandu Valley College, Kathmandu. CGPA 3.65.</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">Completed 2022</p>
+            <div>
+              <h3>Secondary education, 10th grade</h3>
+              <p class="soft">Shree Indreni Vidya Mandir, Kavrepalanchok. CGPA 3.65.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h2>Experience</h2>
+        <ol class="slab timeline">
+          <li>
+            <p class="when">2024</p>
+            <div>
+              <h3>Intern, Utsah Learning Center</h3>
+              <p class="soft">Conducted personal development sessions for children, designed posters in Canva and helped to organise educational activities.</p>
+            </div>
+          </li>
+        </ol>
+
+        <h2>Training and volunteering</h2>
+        <ol class="slab timeline">
+          <li>
+            <p class="when">2024</p>
+            <div>
+              <h3>Personal Development Training</h3>
+              <p class="soft">Utsah Learning Center</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">2024</p>
+            <div>
+              <h3>Volunteer, Pinkcarethon event</h3>
+            </div>
+          </li>
+        </ol>
+
+        <h2>Skills</h2>
+        <div class="skills">
+          <div>
+            <h3>Programming and tech</h3>
+            <ul class="keys">
+              <li>C (basic)</li>
+              <li>JavaScript (basic)</li>
+              <li>PHP (basic)</li>
+              <li>Microsoft Office</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Creative</h3>
+            <ul class="keys">
+              <li>Poster creation</li>
+              <li>Canva</li>
+              <li>Design</li>
+              <li>Editing</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Working with people</h3>
+            <ul class="keys">
+              <li>Communication</li>
+              <li>Leadership</li>
+              <li>Problem solving</li>
+              <li>Analytical thinking</li>
+              <li>Time management</li>
+              <li>Multi-tasking</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Languages</h3>
+            <ul class="keys">
+              <li>Nepali</li>
+              <li>English</li>
+            </ul>
+          </div>
+        </div>
+      </main>
+
+      <footer>© <span id="year">2026</span> Babita Parajuli. Stock photos from <a href="https://unsplash.com">Unsplash</a>.</footer>
+    </div>
+  </div>
+</body>
+</html>

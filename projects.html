@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Babita Parajuli</title>
+  <meta name="description" content="Coding projects by Babita Parajuli: a to-do list app, two calculators and this portfolio website.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="layout">
+    <!-- Profile card: the same on every page -->
+    <aside class="slab profile" aria-label="Profile">
+      <div class="who">
+        <div class="photo"><img src="images/profile.webp" width="480" height="480" alt="Portrait of Babita Parajuli"></div>
+        <div>
+          <p class="name">Babita Parajuli</p>
+          <p class="role">B.Sc.CSIT student</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="key small" id="show-contacts" type="button" aria-controls="contacts">Show contacts</button>
+        <button class="key small" id="theme" type="button">Light mode</button>
+      </div>
+      <ul class="contacts" id="contacts">
+        <li><span class="label">Email</span><a href="mailto:babitaparajuli21918@gmail.com">babitaparajuli21918<wbr>@gmail.com</a></li>
+        <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/babita-parajuli-7324643a0">View my profile</a></li>
+        <li><span class="label">GitHub</span><a href="https://github.com/babitaparajuli21918-eng">See my code</a></li>
+        <li><span class="label">Location</span>Kathmandu, Nepal</li>
+      </ul>
+    </aside>
+
+    <!-- Page content -->
+    <div class="content">
+      <nav aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <main id="main">
+        <h1>Projects</h1>
+        <p class="lead">Things I have built while learning to code, and what each one taught me.</p>
+
+        <div class="projects">
+          <article class="slab tilt project" id="todo">
+            <figure>
+              <img src="images/todo-list.webp" width="900" height="563" alt="Hand ticking off tasks in a notebook">
+              <figcaption class="label">Stock photo</figcaption>
+            </figure>
+            <div>
+              <h2>To-do list</h2>
+              <p>A web app where you can add, edit, tick off and delete your tasks.</p>
+              <dl>
+                <div><dt>Used</dt><dd>Vue, FastAPI (Python) and MySQL</dd></div>
+                <div><dt>Learned</dt><dd>How a web page talks to a backend, so the tasks I add are still there when I come back.</dd></div>
+                <div><dt>When</dt><dd>August 2026</dd></div>
+                <div><dt>Code</dt><dd><a href="https://github.com/babitaparajuli21918-eng/To_do_list">To-do list on GitHub</a></dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="slab tilt project" id="calculator">
+            <figure>
+              <img src="images/python-note.webp" width="900" height="563" loading="lazy" alt="Person holding up a sticky note that says Python">
+              <figcaption class="label">Stock photo</figcaption>
+            </figure>
+            <div>
+              <h2>Calculator</h2>
+              <p>A small Python program that adds, subtracts, multiplies and divides two numbers in the terminal.</p>
+              <dl>
+                <div><dt>Used</dt><dd>Python</dd></div>
+                <div><dt>Learned</dt><dd>How to take numbers from a user and use if and elif to pick the right sum.</dd></div>
+                <div><dt>When</dt><dd>October 2026</dd></div>
+                <div><dt>Code</dt><dd><a href="https://github.com/babitaparajuli21918-eng/Calculator">Calculator on GitHub</a></dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="slab tilt project" id="simple-calculator">
+            <figure>
+              <img src="images/calculator-app.webp" width="900" height="563" loading="lazy" alt="Hand holding a phone with a calculator app open">
+              <figcaption class="label">Stock photo</figcaption>
+            </figure>
+            <div>
+              <h2>Simple calculator</h2>
+              <p>A calculator that works in the browser, with buttons for decimals, percentages and deleting a digit.</p>
+              <dl>
+                <div><dt>Used</dt><dd>HTML, CSS and JavaScript</dd></div>
+                <div><dt>Learned</dt><dd>How to make buttons work with JavaScript, and to plan for odd cases like dividing by zero.</dd></div>
+                <div><dt>When</dt><dd>October 2026</dd></div>
+                <div><dt>Code</dt><dd><a href="https://github.com/babitaparajuli21918-eng/Simple-Calculator">Simple calculator on GitHub</a></dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="slab tilt project" id="portfolio">
+            <figure>
+              <img src="images/css-code.webp" width="900" height="563" loading="lazy" alt="CSS code on a dark screen">
+              <figcaption class="label">Stock photo</figcaption>
+            </figure>
+            <div>
+              <h2>Portfolio</h2>
+              <p>This website. It shows my projects, resume and contact details, and has a dark and a light mode.</p>
+              <dl>
+                <div><dt>Used</dt><dd>HTML, CSS, JavaScript and Vite</dd></div>
+                <div><dt>Learned</dt><dd>That a page can look fine on my computer and still need fixing on a phone, so I check both.</dd></div>
+                <div><dt>When</dt><dd>December 2026</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <div class="actions">
+          <a class="key main-key" href="resume.html">See my resume</a>
+        </div>
+      </main>
+
+      <footer>© <span id="year">2026</span> Babita Parajuli. Stock photos from <a href="https://unsplash.com">Unsplash</a>.</footer>
+    </div>
+  </div>
+</body>
+</html>

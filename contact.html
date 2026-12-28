@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Babita Parajuli</title>
+  <meta name="description" content="Contact Babita Parajuli by email or LinkedIn about an internship or project.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="layout">
+    <!-- Profile card: the same on every page -->
+    <aside class="slab profile" aria-label="Profile">
+      <div class="who">
+        <div class="photo"><img src="images/profile.webp" width="480" height="480" alt="Portrait of Babita Parajuli"></div>
+        <div>
+          <p class="name">Babita Parajuli</p>
+          <p class="role">B.Sc.CSIT student</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="key small" id="show-contacts" type="button" aria-controls="contacts">Show contacts</button>
+        <button class="key small" id="theme" type="button">Light mode</button>
+      </div>
+      <ul class="contacts" id="contacts">
+        <li><span class="label">Email</span><a href="mailto:babitaparajuli21918@gmail.com">babitaparajuli21918<wbr>@gmail.com</a></li>
+        <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/babita-parajuli-7324643a0">View my profile</a></li>
+        <li><span class="label">GitHub</span><a href="https://github.com/babitaparajuli21918-eng">See my code</a></li>
+        <li><span class="label">Location</span>Kathmandu, Nepal</li>
+      </ul>
+    </aside>
+
+    <!-- Page content -->
+    <div class="content">
+      <nav aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <main id="main">
+        <h1>Contact</h1>
+        <p class="lead">Do you have an internship or project in mind? Email me at <a href="mailto:babitaparajuli21918@gmail.com">babitaparajuli21918@gmail.com</a>, message me on <a href="https://www.linkedin.com/in/babita-parajuli-7324643a0">LinkedIn</a>, or use the form. My code is on <a href="https://github.com/babitaparajuli21918-eng">GitHub</a>.</p>
+
+        <div class="contact-grid">
+          <form class="slab" id="message-form" data-email="mailto:babitaparajuli21918@gmail.com">
+            <h2>Write a message</h2>
+            <div>
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <p class="soft">The button opens your email app with this message ready to send.</p>
+            <button class="key main-key" type="submit">Open in email app</button>
+            <p id="form-status" role="status"></p>
+          </form>
+          <section class="slab map-card">
+            <h2>Where I am</h2>
+            <iframe class="map" title="Map of Kathmandu, Nepal" src="https://www.google.com/maps?q=Kathmandu,Nepal&amp;z=11&amp;output=embed" loading="lazy"></iframe>
+          </section>
+        </div>
+      </main>
+
+      <footer>© <span id="year">2026</span> Babita Parajuli. Stock photos from <a href="https://unsplash.com">Unsplash</a>.</footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Babita Parajuli | B.Sc.CSIT student</title>
+  <meta name="description" content="Portfolio of Babita Parajuli, a B.Sc.CSIT student in Kathmandu who enjoys coding, design and editing.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="layout">
+    <!-- Profile card: the same on every page -->
+    <aside class="slab profile" aria-label="Profile">
+      <div class="who">
+        <div class="photo"><img src="images/profile.webp" width="480" height="480" alt="Portrait of Babita Parajuli"></div>
+        <div>
+          <p class="name">Babita Parajuli</p>
+          <p class="role">B.Sc.CSIT student</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="key small" id="show-contacts" type="button" aria-controls="contacts">Show contacts</button>
+        <button class="key small" id="theme" type="button">Light mode</button>
+      </div>
+      <ul class="contacts" id="contacts">
+        <li><span class="label">Email</span><a href="mailto:babitaparajuli21918@gmail.com">babitaparajuli21918<wbr>@gmail.com</a></li>
+        <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/babita-parajuli-7324643a0">View my profile</a></li>
+        <li><span class="label">GitHub</span><a href="https://github.com/babitaparajuli21918-eng">See my code</a></li>
+        <li><span class="label">Location</span>Kathmandu, Nepal</li>
+      </ul>
+    </aside>
+
+    <!-- Page content -->
+    <div class="content">
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <main id="main">
+        <section class="hero">
+          <div>
+            <h1><span>I'm Babita.</span> I'm learning to code, and I design posters.</h1>
+            <p class="lead">I'm a third-semester B.Sc.CSIT student at Kathmandu Valley College. I enjoy coding, design and editing, and I'm looking for an internship where I can practise and improve.</p>
+            <div class="actions">
+              <a class="key main-key" href="projects.html">See my projects</a>
+              <a class="key" href="contact.html">Contact me</a>
+            </div>
+          </div>
+
+          <!-- 3D picture made with CSS: a code window, a poster and a tool bar -->
+          <div class="scene" aria-hidden="true">
+            <div class="stack">
+              <div class="panel code"><pre><i>#include</i> &lt;stdio.h&gt;
+
+<i>int</i> main(<i>void</i>) {
+  printf(<b>"Namaste!"</b>);
+  <i>return</i> 0;
+}</pre></div>
+              <div class="panel poster">
+                <svg viewBox="0 0 200 260" preserveAspectRatio="none">
+                  <circle class="sun" cx="128" cy="92" r="42"/>
+                  <path class="hill-1" d="M0 168 38 118l26 26 40-58 34 46 22-22 40 52v90H0z"/>
+                  <path class="hill-2" d="M0 200c40-34 74-30 106-10s62 14 94-12v82H0z"/>
+                  <path class="lines" d="M20 26h74M20 40h46M20 232h92M20 244h58"/>
+                </svg>
+              </div>
+              <div class="panel tools">
+                <svg viewBox="0 0 24 24"><path d="m5 3 14 8-6 2-3 6z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M7 2v15h15M2 7h15v15"/></svg>
+                <svg viewBox="0 0 24 24"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <h2>What I'm doing</h2>
+        <dl class="slab facts">
+          <div><dt>Studying</dt><dd>B.Sc.CSIT at Kathmandu Valley College, from 2025 to 2029.</dd></div>
+          <div><dt>Coding</dt><dd>Building on my basic skills in C, JavaScript and PHP.</dd></div>
+          <div><dt>Designing</dt><dd>Creating posters and editing. I used Canva in my internship.</dd></div>
+          <div><dt>Looking for</dt><dd>An internship in the IT sector, with hands-on work in a team.</dd></div>
+        </dl>
+
+        <h2>My projects</h2>
+        <div class="grid four">
+          <a class="slab tilt work" href="projects.html#todo">
+            <img src="images/todo-list.webp" width="900" height="563" loading="lazy" alt="Hand ticking off tasks in a notebook">
+            <span class="work-text"><span class="label">Stock photo</span><strong>To-do list</strong></span>
+          </a>
+          <a class="slab tilt work" href="projects.html#calculator">
+            <img src="images/python-note.webp" width="900" height="563" loading="lazy" alt="Person holding up a sticky note that says Python">
+            <span class="work-text"><span class="label">Stock photo</span><strong>Calculator</strong></span>
+          </a>
+          <a class="slab tilt work" href="projects.html#simple-calculator">
+            <img src="images/calculator-app.webp" width="900" height="563" loading="lazy" alt="Hand holding a phone with a calculator app open">
+            <span class="work-text"><span class="label">Stock photo</span><strong>Simple calculator</strong></span>
+          </a>
+          <a class="slab tilt work" href="projects.html#portfolio">
+            <img src="images/css-code.webp" width="900" height="563" loading="lazy" alt="CSS code on a dark screen">
+            <span class="work-text"><span class="label">Stock photo</span><strong>Portfolio</strong></span>
+          </a>
+        </div>
+      </main>
+
+      <footer>© <span id="year">2026</span> Babita Parajuli. Stock photos from <a href="https://unsplash.com">Unsplash</a>.</footer>
+    </div>
+  </div>
+</body>
+</html>
